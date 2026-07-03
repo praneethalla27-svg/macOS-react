@@ -1,0 +1,61 @@
+.dock{
+    display: flex;
+    gap:0.75rem;
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(156, 155, 155, 0.141);
+    backdrop-filter: blur(20px);
+    padding-inline: 1rem;
+    padding-block: 1rem;
+}
+
+img{
+    width: 2rem;
+    height: 2rem;
+}
+
+.icon{
+    padding:0.65rem;
+    border-radius: 0.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1/1;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.github{
+    background-color: #fff;
+}
+.note{
+    background:linear-gradient(to bottom, #ce870d, #bc9509);
+}
+.pdf{
+    background:linear-gradient(to bottom, #da420f, #db4f09);
+}
+.calender{
+    background:linear-gradient(to bottom, #0e5dcb, #1345d9);
+}
+.mail{
+    background:linear-gradient(to bottom, #0daece, #12a7cc);
+}
+.spotify{
+    background:linear-gradient(to bottom, #07ba40, #0fc342);
+}
+.link{
+    background:linear-gradient(to bottom, #d72f9f, #ab38ab);
+}
+.terminal{
+    background:linear-gradient(to bottom, #411744, #c661c5);
+}
+
+.icon:hover{
+    transform: scale(1.25) translateY(-0.4rem);
+}
+
+.icon:hover + .icon,
+.icon:has(+ .icon:hover){
+    transform: scale(1) translateY(-0.2rem);
+}   

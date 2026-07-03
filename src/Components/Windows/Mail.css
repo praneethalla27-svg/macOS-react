@@ -1,0 +1,16 @@
+.mail-wind{
+    height: 100%;
+    position: relative;
+}
+.mail-wind a{
+    text-decoration: none;
+    font-size: 2rem;
+    color: white;
+    padding: 1rem;
+    background-color: #383838;
+    border-radius: 1rem;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}

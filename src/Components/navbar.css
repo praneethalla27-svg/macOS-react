@@ -1,0 +1,36 @@
+.navbar{
+    width: 100%;
+    background-color: #f6ecec29;
+    color: white;
+    padding: 0rem 1rem;
+    /* padding-inline: 1rem; */
+    /* padding-block: 0.5rem; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar .nav-left{
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+    font-size: 0.9rem;
+    align-items: center;
+}
+
+.navbar .nav-left img{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.navbar .nav-right{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0rem 1rem;
+}
+
+.navbar .nav-right img{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+

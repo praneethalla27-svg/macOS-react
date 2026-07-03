@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "DevConnect",
+    "description": "A modern developer social platform built with the MERN stack featuring authentication, posts, profiles, and real-time interactions.",
+    "tags": ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    "repoLink": "https://github.com/bradtraversy/devconnector",
+    "demoLink": "https://devconnector-frontend.onrender.com"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "title": "React Admin Dashboard",
+    "description": "A fully responsive admin dashboard with analytics, charts, tables, dark mode, and customizable components.",
+    "tags": ["React", "Material UI", "Dashboard", "Charts"],
+    "repoLink": "https://github.com/marmelab/react-admin",
+    "demoLink": "https://marmelab.com/react-admin/"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "title": "Chat Application",
+    "description": "Real-time chat application supporting private messaging, group chats, typing indicators, and online presence.",
+    "tags": ["React", "Socket.io", "Node.js", "Express"],
+    "repoLink": "https://github.com/socketio/chat-example",
+    "demoLink": "https://socket.io/get-started/chat"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd",
+    "title": "Expense Tracker",
+    "description": "A personal finance manager with expense tracking, budgeting, analytics, and transaction history.",
+    "tags": ["React", "Firebase", "Chart.js"],
+    "repoLink": "https://github.com/alan2207/bulletproof-react",
+    "demoLink": "https://bulletproof-react-app.vercel.app"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    "title": "Task Manager",
+    "description": "A Kanban-style project management application with drag-and-drop task organization and team collaboration.",
+    "tags": ["React", "TypeScript", "Redux", "DnD"],
+    "repoLink": "https://github.com/atlassian/react-beautiful-dnd",
+    "demoLink": "https://react-beautiful-dnd.netlify.app"
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1516321497487-e288fb19713f",
+    "title": "Weather Dashboard",
+    "description": "Weather forecast application displaying current conditions, hourly forecasts, and location-based weather data.",
+    "tags": ["React", "API", "CSS", "OpenWeather"],
+    "repoLink": "https://github.com/public-apis/public-apis",
+    "demoLink": "https://openweathermap.org"
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1484417894907-623942c8ee29",
+    "title": "E-Commerce Store",
+    "description": "A complete shopping platform featuring product listings, cart functionality, secure checkout, and user authentication.",
+    "tags": ["React", "Redux", "Stripe", "Node.js"],
+    "repoLink": "https://github.com/medusajs/medusa",
+    "demoLink": "https://demo.medusajs.com"
+  },
+  {
+    "id": 8,
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "Portfolio Website",
+    "description": "A responsive developer portfolio with animations, project showcases, blogs, and contact functionality.",
+    "tags": ["React", "Framer Motion", "Tailwind CSS"],
+    "repoLink": "https://github.com/cobidev/gatsby-simplefolio",
+    "demoLink": "https://gatsby-simplefolio.netlify.app"
+  },
+  {
+    "id": 9,
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "title": "Movie Explorer",
+    "description": "Browse trending movies, TV shows, ratings, and trailers using a modern responsive interface.",
+    "tags": ["React", "TMDB API", "Axios"],
+    "repoLink": "https://github.com/LucasBassetti/react-movies",
+    "demoLink": "https://react-movies-app.vercel.app"
+  },
+  {
+    "id": 10,
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+    "title": "Code Snippet Manager",
+    "description": "Store, organize, search, and share programming snippets with syntax highlighting and categories.",
+    "tags": ["React", "Node.js", "MongoDB", "Prism.js"],
+    "repoLink": "https://github.com/appwrite/runkit",
+    "demoLink": "https://appwrite.io"
+  }
+]

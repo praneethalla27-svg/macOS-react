@@ -1,0 +1,15 @@
+.note-wind{
+    color:rgb(188, 184, 184);
+    font-size: 0.55rem;
+    height: 100%;
+    overflow:auto;
+    padding: 0.5rem;
+}
+
+.markdown{
+    padding-bottom:10rem;
+}
+
+.markdown .pre{
+    background-color: transparent;
+}

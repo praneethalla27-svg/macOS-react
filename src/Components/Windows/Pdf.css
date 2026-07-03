@@ -1,0 +1,12 @@
+.resume-wind{
+    overflow:hidden;
+    height:100%;
+    width:100%;
+    min-height:0;
+}
+.resume-wind iframe{
+    width:100%;
+    height:100%;
+    display:block;
+    border:0;
+}

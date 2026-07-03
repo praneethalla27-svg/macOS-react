@@ -1,0 +1,9 @@
+.apple-wind{
+    height: 100%;
+    overflow:auto
+}
+
+.apple-wind iframe{
+    width: 100%;
+    height: 100%;
+}
